@@ -1,6 +1,6 @@
 {
-  "fetch_time": "2026-12-11T10:46:39.627865Z",
-  "fetch_time_bjt": "2026-12-11T18:46:39.627894+08:00",
+  "fetch_time": "2026-12-11T21:09:20.389334Z",
+  "fetch_time_bjt": "2026-12-12T05:09:20.389348+08:00",
   "markets": {
     "US": {
       "name": "美股",
@@ -10,48 +10,48 @@
           "code": "^GSPC",
           "name": "标普500",
           "market": "US",
-          "price": 7046.57,
-          "chg": -2.91,
-          "prev_close": 7258.07,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 7066.17,
+          "chg": 0.28,
+          "prev_close": 7046.57,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "^IXIC",
           "name": "纳斯达克",
           "market": "US",
-          "price": 23334.34,
-          "chg": -3.03,
-          "prev_close": 24063.38,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 23587.96,
+          "chg": 1.09,
+          "prev_close": 23334.34,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "^SOX",
           "name": "费城半导体",
           "market": "US",
-          "price": 8794.95,
-          "chg": -4.69,
-          "prev_close": 9228.14,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 9167.84,
+          "chg": 4.24,
+          "prev_close": 8794.95,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         }
       ],
@@ -60,211 +60,205 @@
           "code": "NVDA",
           "name": "英伟达",
           "market": "US",
-          "price": 125.57,
-          "chg": -5.46,
-          "prev_close": 132.82,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 127.53,
+          "chg": 1.56,
+          "prev_close": 125.57,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "MSFT",
           "name": "微软",
           "market": "US",
-          "price": 441.6,
-          "chg": -3.56,
-          "prev_close": 457.89,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 439.91,
+          "chg": -0.38,
+          "prev_close": 441.6,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "GOOGL",
           "name": "谷歌",
           "market": "US",
-          "price": 271.98,
-          "chg": -3.74,
-          "prev_close": 282.54,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 268.85,
+          "chg": -1.15,
+          "prev_close": 271.98,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "META",
           "name": "Meta",
           "market": "US",
-          "price": 649.34,
-          "chg": -0.28,
-          "prev_close": 651.17,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 687.34,
+          "chg": 5.85,
+          "prev_close": 649.34,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "AMD",
           "name": "AMD",
           "market": "US",
-          "price": 407.45,
-          "chg": -6.94,
-          "prev_close": 437.85,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 420.28,
+          "chg": 3.15,
+          "prev_close": 407.45,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "AVGO",
           "name": "博通",
           "market": "US",
-          "price": 322.66,
-          "chg": 1.99,
-          "prev_close": 316.37,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 350.8,
+          "chg": 8.72,
+          "prev_close": 322.66,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "TSM",
           "name": "台积电ADR",
           "market": "US",
-          "price": 324.26,
-          "chg": -4.73,
-          "prev_close": 340.37,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 330.64,
+          "chg": 1.97,
+          "prev_close": 324.26,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "MU",
           "name": "美光",
           "market": "US",
-          "price": 709.77,
-          "chg": -3.97,
-          "prev_close": 739.08,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 756.75,
+          "chg": 6.62,
+          "prev_close": 709.77,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "SMCI",
           "name": "SuperMicro",
           "market": "US",
-          "price": 22.37,
-          "chg": -6.28,
-          "prev_close": 23.87,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 21.58,
+          "chg": -3.53,
+          "prev_close": 22.37,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "PLTR",
           "name": "Palantir",
           "market": "US",
-          "price": 180.87,
-          "chg": -4.0,
-          "prev_close": 188.41,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 179.83,
+          "chg": -0.57,
+          "prev_close": 180.87,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 49599.6,
-          "row_stale": false
-        },
-        {
-          "code": "VRT",
-          "name": "Vertiv",
-          "market": "US",
-          "price": 170.46,
-          "chg": -7.87,
-          "prev_close": 185.03,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
-          "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-11T10:46:39.627865Z",
-          "is_fallback": false,
-          "stale_seconds": 49599.6,
+          "stale_seconds": 560.4,
           "row_stale": false
         },
         {
           "code": "ANET",
           "name": "Arista",
           "market": "US",
-          "price": 188.07,
-          "chg": -3.55,
-          "prev_close": 195.0,
-          "market_date": "2026-12-10",
-          "as_of_bjt": "2026-12-11T05:00:00+08:00",
+          "price": 189.52,
+          "chg": 0.77,
+          "prev_close": 188.07,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
           "source": "yfinance",
-          "as_of": "2026-12-10T16:00:00-05:00",
-          "retrieved_at": "2026-12-10T23:41:47.773022Z",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
           "is_fallback": false,
-          "stale_seconds": 9707.8,
-          "row_stale": false,
-          "carried_forward": true,
-          "carried_reason": "missing",
-          "carried_at": "2026-12-11T10:46:39.627865Z"
+          "stale_seconds": 560.4,
+          "row_stale": false
+        },
+        {
+          "code": "VRT",
+          "name": "Vertiv",
+          "market": "US",
+          "price": 172.25,
+          "chg": 1.05,
+          "prev_close": 170.46,
+          "market_date": "2026-12-11",
+          "as_of_bjt": "2026-12-12T05:00:00+08:00",
+          "source": "yfinance",
+          "as_of": "2026-12-11T16:00:00-05:00",
+          "retrieved_at": "2026-12-11T21:09:20.389334Z",
+          "is_fallback": false,
+          "stale_seconds": 560.4,
+          "row_stale": false
         }
       ],
-      "as_of": "2026-12-10T16:00:00-05:00",
-      "as_of_bjt": "2026-12-11T05:00:00+08:00",
-      "market_date": "2026-12-10",
+      "as_of": "2026-12-11T16:00:00-05:00",
+      "as_of_bjt": "2026-12-12T05:00:00+08:00",
+      "market_date": "2026-12-11",
       "status": "fresh",
       "coverage": "15/15",
       "date_spread": [
-        "2026-12-10",
-        "2026-12-10"
+        "2026-12-11",
+        "2026-12-11"
       ],
-      "stale_rows": [],
-      "carried_rows": [
-        "ANET"
-      ]
+      "stale_rows": []
     },
     "HK": {
       "name": "港股",
@@ -284,7 +278,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "^HSCE",
@@ -300,7 +297,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "stocks": [
@@ -318,7 +318,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "9988.HK",
@@ -334,7 +337,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "3690.HK",
@@ -350,7 +356,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "9999.HK",
@@ -366,7 +375,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "1024.HK",
@@ -382,7 +394,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "0020.HK",
@@ -398,7 +413,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "0981.HK",
@@ -414,7 +432,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "1810.HK",
@@ -430,7 +451,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 9999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "as_of": "2026-12-11T16:00:00+08:00",
@@ -442,7 +466,19 @@
         "2026-12-11",
         "2026-12-11"
       ],
-      "stale_rows": []
+      "stale_rows": [],
+      "carried_rows": [
+        "^HSI",
+        "^HSCE",
+        "0700.HK",
+        "9988.HK",
+        "3690.HK",
+        "9999.HK",
+        "1024.HK",
+        "0020.HK",
+        "0981.HK",
+        "1810.HK"
+      ]
     },
     "JP": {
       "name": "日股",
@@ -462,7 +498,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "stocks": [
@@ -480,7 +519,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "6857.T",
@@ -496,7 +538,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "6146.T",
@@ -512,7 +557,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "4063.T",
@@ -528,7 +576,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "6758.T",
@@ -544,7 +595,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "6981.T",
@@ -560,7 +614,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 17199.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "as_of": "2026-12-11T15:00:00+09:00",
@@ -572,7 +629,16 @@
         "2026-12-11",
         "2026-12-11"
       ],
-      "stale_rows": []
+      "stale_rows": [],
+      "carried_rows": [
+        "^N225",
+        "8035.T",
+        "6857.T",
+        "6146.T",
+        "4063.T",
+        "6758.T",
+        "6981.T"
+      ]
     },
     "KR": {
       "name": "韩股",
@@ -592,7 +658,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 15399.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "stocks": [
@@ -610,7 +679,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 15399.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "000660.KS",
@@ -626,7 +698,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 15399.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "as_of": "2026-12-11T15:30:00+09:00",
@@ -638,7 +713,12 @@
         "2026-12-11",
         "2026-12-11"
       ],
-      "stale_rows": []
+      "stale_rows": [],
+      "carried_rows": [
+        "^KS11",
+        "005930.KS",
+        "000660.KS"
+      ]
     },
     "TW": {
       "name": "台股",
@@ -658,7 +738,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 18999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "stocks": [
@@ -676,7 +759,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 18999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "2454.TW",
@@ -692,7 +778,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 18999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "3008.TW",
@@ -708,7 +797,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 18999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         },
         {
           "code": "2317.TW",
@@ -724,7 +816,10 @@
           "retrieved_at": "2026-12-11T10:46:39.627865Z",
           "is_fallback": false,
           "stale_seconds": 18999.6,
-          "row_stale": false
+          "row_stale": false,
+          "carried_forward": true,
+          "carried_reason": "regressed",
+          "carried_at": "2026-12-11T21:09:20.389334Z"
         }
       ],
       "as_of": "2026-12-11T13:30:00+08:00",
@@ -736,7 +831,14 @@
         "2026-12-11",
         "2026-12-11"
       ],
-      "stale_rows": []
+      "stale_rows": [],
+      "carried_rows": [
+        "^TWII",
+        "2330.TW",
+        "2454.TW",
+        "3008.TW",
+        "2317.TW"
+      ]
     }
   }
 }
