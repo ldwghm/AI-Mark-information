@@ -1,11 +1,27 @@
 {
-  "fetch_time": "2026-12-18T10:41:22.880797Z",
-  "fetch_time_bjt": "2026-12-18T18:41:22.880820+08:00",
+  "fetch_time": "2026-12-18T13:32:43.111352Z",
+  "fetch_time_bjt": "2026-12-18T21:32:43.111374+08:00",
   "markets": {
     "US": {
       "name": "美股",
       "timezone": "America/New_York",
       "indices": [
+        {
+          "code": "^GSPC",
+          "name": "标普500",
+          "market": "US",
+          "price": 7196.6,
+          "chg": 3.19,
+          "prev_close": 6974.08,
+          "market_date": "2026-12-17",
+          "as_of_bjt": "2026-12-18T05:00:00+08:00",
+          "source": "yfinance",
+          "as_of": "2026-12-17T16:00:00-05:00",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
+          "is_fallback": false,
+          "stale_seconds": 59563.1,
+          "row_stale": false
+        },
         {
           "code": "^IXIC",
           "name": "纳斯达克",
@@ -17,9 +33,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -33,29 +49,10 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
-        },
-        {
-          "code": "^GSPC",
-          "name": "标普500",
-          "market": "US",
-          "price": 7196.6,
-          "chg": 3.19,
-          "prev_close": 6974.08,
-          "market_date": "2026-12-17",
-          "as_of_bjt": "2026-12-18T05:00:00+08:00",
-          "source": "yfinance",
-          "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T00:10:15.224817Z",
-          "is_fallback": false,
-          "stale_seconds": 11415.2,
-          "row_stale": false,
-          "carried_forward": true,
-          "carried_reason": "missing",
-          "carried_at": "2026-12-18T10:41:22.880797Z"
         }
       ],
       "stocks": [
@@ -70,9 +67,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -86,9 +83,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -102,9 +99,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -118,9 +115,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -134,9 +131,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -150,9 +147,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -166,9 +163,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -182,9 +179,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -198,9 +195,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -214,9 +211,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -230,9 +227,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         },
         {
@@ -246,9 +243,9 @@
           "as_of_bjt": "2026-12-18T05:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-17T16:00:00-05:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 49282.9,
+          "stale_seconds": 59563.1,
           "row_stale": false
         }
       ],
@@ -261,10 +258,7 @@
         "2026-12-17",
         "2026-12-17"
       ],
-      "stale_rows": [],
-      "carried_rows": [
-        "^GSPC"
-      ]
+      "stale_rows": []
     },
     "HK": {
       "name": "港股",
@@ -281,9 +275,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -297,9 +291,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         }
       ],
@@ -315,9 +309,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -331,9 +325,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -347,9 +341,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -363,9 +357,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -379,9 +373,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -395,9 +389,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -411,9 +405,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         },
         {
@@ -427,9 +421,9 @@
           "as_of_bjt": "2026-12-18T16:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T16:00:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 9682.9,
+          "stale_seconds": 19963.1,
           "row_stale": false
         }
       ],
@@ -459,9 +453,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         }
       ],
@@ -477,9 +471,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         },
         {
@@ -493,9 +487,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         },
         {
@@ -509,9 +503,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         },
         {
@@ -525,9 +519,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         },
         {
@@ -541,9 +535,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         },
         {
@@ -557,9 +551,9 @@
           "as_of_bjt": "2026-12-18T14:00:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:00:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 16882.9,
+          "stale_seconds": 27163.1,
           "row_stale": false
         }
       ],
@@ -589,9 +583,9 @@
           "as_of_bjt": "2026-12-18T14:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:30:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 15082.9,
+          "stale_seconds": 25363.1,
           "row_stale": false
         }
       ],
@@ -607,9 +601,9 @@
           "as_of_bjt": "2026-12-18T14:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:30:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 15082.9,
+          "stale_seconds": 25363.1,
           "row_stale": false
         },
         {
@@ -623,9 +617,9 @@
           "as_of_bjt": "2026-12-18T14:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T15:30:00+09:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 15082.9,
+          "stale_seconds": 25363.1,
           "row_stale": false
         }
       ],
@@ -655,9 +649,9 @@
           "as_of_bjt": "2026-12-18T13:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T13:30:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 18682.9,
+          "stale_seconds": 28963.1,
           "row_stale": false
         }
       ],
@@ -673,9 +667,9 @@
           "as_of_bjt": "2026-12-18T13:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T13:30:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 18682.9,
+          "stale_seconds": 28963.1,
           "row_stale": false
         },
         {
@@ -689,9 +683,9 @@
           "as_of_bjt": "2026-12-18T13:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T13:30:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 18682.9,
+          "stale_seconds": 28963.1,
           "row_stale": false
         },
         {
@@ -705,9 +699,9 @@
           "as_of_bjt": "2026-12-18T13:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T13:30:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 18682.9,
+          "stale_seconds": 28963.1,
           "row_stale": false
         },
         {
@@ -721,9 +715,9 @@
           "as_of_bjt": "2026-12-18T13:30:00+08:00",
           "source": "yfinance",
           "as_of": "2026-12-18T13:30:00+08:00",
-          "retrieved_at": "2026-12-18T10:41:22.880797Z",
+          "retrieved_at": "2026-12-18T13:32:43.111352Z",
           "is_fallback": false,
-          "stale_seconds": 18682.9,
+          "stale_seconds": 28963.1,
           "row_stale": false
         }
       ],
